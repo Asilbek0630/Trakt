@@ -1,0 +1,185 @@
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.about-section {
+  padding: 80px 0;
+  color: #333;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-header h2 {
+  font-size: 2.5rem;
+  margin-bottom: 5px;
+  color: #007bff;
+}
+
+.section-header .subtitle {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.services-container {
+  margin-bottom: 80px;
+}
+
+.service-details-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 40px;
+  flex-direction: row-reverse;
+}
+
+.service-image-container {
+  flex: 1 1 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.service-image-container img {
+  max-width: 100%;
+  height: auto;
+}
+
+.service-text-content {
+  flex: 1 1 50%;
+}
+
+.service-text-content p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.service-text-content ul {
+  margin-bottom: 20px;
+  padding-left: 20px;
+}
+
+.service-text-content li {
+  position: relative;
+  margin-bottom: 8px;
+}
+
+.service-text-content li::before {
+  content: '✓';
+  color: #007bff;
+  font-weight: bold;
+  position: absolute;
+  left: -20px;
+}
+
+.service-text-content li span {
+  font-weight: bold;
+}
+
+.service-title {
+  font-size: 1.5rem;
+  margin-top: 25px;
+  margin-bottom: 10px;
+  color: #007bff;
+}
+
+.service-extra-info {
+  background-color: #f0f8ff;
+  padding: 20px;
+  border-left: 4px solid #007bff;
+  line-height: 1.5;
+}
+
+.about-us-container {
+  background-color: #f8f8f8;
+}
+
+.white-background {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.about-us-container .section-header {
+  margin-bottom: 20px;
+}
+
+.about-us-container h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #007bff;
+}
+
+.advantages-list {
+  margin-bottom: 40px;
+}
+
+.advantages-list li {
+  position: relative;
+  margin-bottom: 10px;
+}
+
+.advantages-list li::before {
+  content: '✓';
+  color: #007bff;
+  font-weight: bold;
+  position: absolute;
+  left: -20px;
+}
+
+.info-box-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.info-box {
+  background-color: #f0f8ff;
+  padding: 20px;
+  border-left: 4px solid #007bff;
+  line-height: 1.6;
+}
+
+.contact-info {
+  background-color: #f8f8f8;
+  border-left: 4px solid #ccc;
+  text-align: center;
+}
+
+@media (max-width: 992px) {
+  .service-details-row {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 576px) {
+  .section-header h2 {
+    font-size: 2rem;
+  }
+
+  .section-header .subtitle {
+    font-size: 1rem;
+  }
+
+  .service-title {
+    font-size: 1.25rem;
+  }
+
+  .about-us-container h3 {
+    font-size: 1.25rem;
+  }
+}

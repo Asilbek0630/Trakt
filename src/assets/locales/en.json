@@ -1,0 +1,221 @@
+{
+  "home": "Home",
+  "about_nav": "About",
+  "services_nav": "Services",
+  "shipments": "Shipments",
+  "benefits": "Benefits",
+  "contact": "Contact",
+  "btn": "Contact Us",
+  "Hero": {
+    "hero_title": "We guarantee fast and safe delivery!",
+    "hero_text": "Our fleet consists of the best trucks in their class, ensuring that your goods are delivered quickly, safely, and on time anywhere.",
+    "hero_button": "Get Started"
+  },
+  "features_section": {
+    "title": "Our Delivery",
+    "highlight": "Your Advantage",
+    "subtitle": "The company's main goal is to provide high-quality logistics, delivering goods to any point in Europe and the CIS in the most convenient and reliable way."
+  },
+  "advantages": [
+    {
+      "image": "https://www.wtlogistic.uz/assets/advantage1-Bmm08B2z.png",
+      "title": "Experience since 2020",
+      "description": "Providing road freight services since 2020"
+    },
+    {
+      "image": "https://www.wtlogistic.uz/assets/advantage2-CoUeTPih.png",
+      "title": "High-level service",
+      "description": "Professional service and a comprehensive approach to every client"
+    },
+    {
+      "image": "https://www.wtlogistic.uz/assets/advantage3-C6M_vSwc.png",
+      "title": "Top rating",
+      "description": "WTL community gave the highest reliability rating (5 stars)"
+    }
+  ],
+  "service_items": [
+    {
+      "image": "https://www.wtlogistic.uz/assets/uslug1-uPCUvYpj.svg",
+      "title": "Road Freight",
+      "description": "We provide reliable and efficient road freight services for your goods"
+    },
+    {
+      "image": "https://www.wtlogistic.uz/assets/uslug2-BAjZgUcU.svg",
+      "title": "Cargo Consolidation",
+      "description": "Combining several small cargo shipments for optimized delivery"
+    },
+    {
+      "image": "https://www.wtlogistic.uz/assets/uslug3-DZ8f4Bw7.svg",
+      "title": "Delivery from China",
+      "description": "We organize fast and reliable delivery of goods from China"
+    },
+    {
+      "image": "https://www.wtlogistic.uz/assets/uslug3-DZ8f4Bw7.svg",
+      "title": "Delivery to Hard-to-Reach Areas",
+      "description": "Providing delivery services to the most remote and hard-to-reach regions"
+    },
+    {
+      "image": "https://www.wtlogistic.uz/assets/uslug5-BOhojed_.svg",
+      "title": "Warehouse Services",
+      "description": "Providing modern warehouses to store your goods"
+    }
+  ],
+  "about": {
+    "services": {
+      "services_title": "Services",
+      "services_subtitle": "Consolidated cargo delivery",
+      "service_intro": "Special service for small shipments. Fast and reliable delivery on Uzbekistan, Russia, and Kazakhstan routes.",
+      "service1_weight": "Cargo Weight:",
+      "service1_range": "From 1 kg to 10 tons",
+      "service1_routes": "Main Routes:",
+      "service1_routes_detail": "Uzbekistan-Russia, Uzbekistan-Kazakhstan and reverse routes",
+      "service2_title": "Road Freight",
+      "service2_text": "Special transport service for large cargo. Delivery across Uzbekistan, Russia, Kazakhstan, Turkey, and Europe.",
+      "service2_weight": "Cargo Weight:",
+      "service2_range": "From 10 to 21 tons",
+      "service2_routes": "Routes:",
+      "service2_routes_detail": "Uzbekistan, Russia, Kazakhstan, Turkey, and Europe",
+      "service_extra_info": "These shipments play a crucial role in supporting different industries and ensuring national economic stability. We provide comprehensive services for domestic and international cargo transportation, including container, sea, rail, road, and air transport.",
+      "service_image_alt": "Truck"
+    },
+    "about_us": {
+      "about_title": "About Us",
+      "about_subtitle": "A dynamically developing company with over 5 years of experience in the freight market. Our routes include Europe, Russia, Turkey, and CIS countries.",
+      "advantages_title": "Our Advantages",
+      "advantages_list": [
+        "Trucks from 1 to 22 tons.",
+        "Transporting and forwarding cargoes of any complexity.",
+        "Assistance during loading and unloading.",
+        "Customs brokerage support.",
+        "Working with individuals and entrepreneurs.",
+        "Flexible payment terms."
+      ],
+      "info_boxes": [
+        { "text": "Transit delivery (consolidated shipments) is always economical." },
+        { "text": "Company advantages are retained: reliable transport, experienced drivers, proven routes, and guaranteed safety of your property." },
+        { "text": "Even for urgent orders, transport is always available." },
+        { "text": "Monitoring all stages of delivery: we know exactly where your cargo is, its duration, and the estimated arrival date." },
+        { "text": "We have earned a reputation as a reliable partner in the market." },
+        { "text": "You can trust us." },
+        { "text": "Leave a request on the website or simply call for advice on any questions regarding delivery on a specific date.", "contact": true }
+      ]
+    }
+  },
+  "transport": {
+    "reliability": {
+      "title": "Reliability and Safety",
+      "subtitle": "We guarantee the reliable and safe delivery of your cargo using modern technologies and proven methods.",
+      "advantages": [
+        { "title": "Experienced team", "description": "Our specialists ensure high-quality service." },
+        { "title": "Customer support", "description": "24/7 support and cargo safety are our priorities." },
+        { "title": "Global network", "description": "Through a wide logistics network, we deliver your cargo quickly and conveniently." },
+        { "title": "Fast delivery", "description": "Prompt and guaranteed delivery to any destination." }
+      ]
+    },
+    "delivery_content": [
+      {
+        "image": "https://www.wtlogistic.uz/assets/russia-truck-Dy4GX_At.webp",
+        "title": "Delivery from Turkey",
+        "description": "Reliable cargo transportation services from Turkey to Uzbekistan."
+      },
+      {
+        "image": "https://www.wtlogistic.uz/assets/regional-truck-Ccc1ZLwb.png",
+        "title": "Delivery from Europe",
+        "description": "Reliable logistics services for fast and convenient delivery from Europe."
+      },
+      {
+        "image": "https://www.wtlogistic.uz/assets/europa-truck-DSyMklPq.webp",
+        "title": "Delivery from China",
+        "description": "We organize fast and reliable delivery of goods from China."
+      },
+      {
+        "image": "https://www.wtlogistic.uz/assets/kazakhstan-truck-DIwjfxVn.jpeg",
+        "title": "Delivery from Russia",
+        "description": "We deliver cargo from Russia to Uzbekistan quickly and safely."
+      },
+      {
+        "image": "https://www.wtlogistic.uz/assets/regional-truck-Ccc1ZLwb.png",
+        "title": "Delivery from Kazakhstan",
+        "description": "We deliver goods from Kazakhstan on time and with a guarantee."
+      }
+    ],
+    "trucks": {
+      "title": "Our Trucks"
+    },
+    "tabs_content": {
+      "konstruksiya": {
+        "image": "https://www.wtlogistic.uz/assets/eurofura-InAm4YcL.png",
+        "title": "Eurofura",
+        "description": "Consolidated cargo, refrigerated transport, car transport and other types.",
+        "volumeOptions": [
+          { "m3": "92 m³ (EURO)", "t": "19 t", "active": true },
+          { "m3": "90 m³ (EURO)", "t": "19 t" },
+          { "m3": "60 m³ (EURO)", "t": "12 t" }
+        ],
+        "specs": [
+          { "label": "Cargo height", "value": "19.4 m" },
+          { "label": "Cargo width", "value": "2.45 m" },
+          { "label": "Cargo volume", "value": "92 m³" },
+          { "label": "Carrying capacity", "value": "20-24 tons" }
+        ]
+      },
+      "tasar": {
+        "image": "https://www.wtlogistic.uz/assets/bigtonna-xZG42uLJ.png",
+        "title": "Tasar",
+        "description": "Features and advantages of Tasar truck.",
+        "volumeOptions": [
+          { "m3": "85 m³ (EURO)", "t": "18 t", "active": true },
+          { "m3": "75 m³ (EURO)", "t": "17 t" }
+        ],
+        "specs": [
+          { "label": "Cargo height", "value": "18.0 m" },
+          { "label": "Cargo width", "value": "2.40 m" },
+          { "label": "Cargo volume", "value": "85 m³" },
+          { "label": "Carrying capacity", "value": "18-22 tons" }
+        ]
+      },
+      "oʻrta hajmli": {
+        "image": "https://www.wtlogistic.uz/assets/eurofura-InAm4YcL.png",
+        "title": "Medium-sized truck",
+        "description": "Efficient and reliable solutions for medium-sized cargo.",
+        "volumeOptions": [
+          { "m3": "45 m³ (EURO)", "t": "8 t", "active": true },
+          { "m3": "30 m³ (EURO)", "t": "5 t" }
+        ],
+        "specs": [
+          { "label": "Cargo height", "value": "12.0 m" },
+          { "label": "Cargo width", "value": "2.20 m" },
+          { "label": "Cargo volume", "value": "45 m³" },
+          { "label": "Carrying capacity", "value": "5-10 tons" }
+        ]
+      }
+    },
+    "buttons": {
+      "order": "Place an order"
+    }
+  },
+   "offer": {
+    "title": "Fast and reliable international cargo delivery",
+    "from": "From",
+    "to": "To",
+    "cargo": "Cargo name",
+    "phone": "Phone",
+    "send": "Send"
+  },
+  "footer": {
+    "home": {
+      "title": "📌 Home",
+      "about": "About Us",
+      "services": "Services",
+      "pricing": "Pricing",
+      "tracking": "Tracking"
+    },
+    "contacts": {
+      "title": "📞 Contacts"
+    },
+    "follow": {
+      "title": "🌐 Follow us"
+    },
+    "rights": "© 2025 TransCompany. All rights reserved."
+  }
+}

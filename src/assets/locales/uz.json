@@ -1,0 +1,222 @@
+{
+  "home": "Asosiy",
+  "about_nav": "Biz haqimizda",
+  "services_nav": "Xizmatlar",
+  "shipments": "Tashishlar",
+  "benefits": "Afzalliklar",
+  "contact": "Aloqa",
+  "btn": "Biz bilan bog'laning",
+  "Hero": {
+    "hero_title": "Biz tez va xavfsiz yetkazib berishni kafolatlaymiz!",
+    "hero_text": "Bizning parkimiz o‘z sinfidagi eng yaxshi yuk mashinalaridan iborat bo‘lib, yuklaringizni qayerga bo‘lmasin tez, xavfsiz va o‘z vaqtida yetkazib beradi.",
+    "hero_button": "Biz bilan boshlang"
+  },
+  "features_section": {
+    "title": "Bizning yetkazib berish",
+    "highlight": "Sizning afzalligingiz",
+    "subtitle": "Kompaniyaning asosiy maqsadi biznesni yuqori sifatli logistika, Yevropa va MDHning istalgan nuqtasiga yuklarni eng qulay va ishonchli bilan ta’minlashdan iborat."
+  },
+  "advantages": [
+    {
+      "image": "https://www.wtlogistic.uz/assets/advantage1-Bmm08B2z.png",
+      "title": "2020 yildan tajriba",
+      "description": "2020 yildan beri avtomobil yuk tashish sohasida"
+    },
+    {
+      "image": "https://www.wtlogistic.uz/assets/advantage2-CoUeTPih.png",
+      "title": "Yuqori darajadagi xizmat",
+      "description": "Professional xizmat va har bir mijozga kompleks yondashuv"
+    },
+    {
+      "image": "https://www.wtlogistic.uz/assets/advantage3-C6M_vSwc.png",
+      "title": "Eng yuqori ball",
+      "description": "WTL hamjamiyatining ishonchlilik reytingida eng yuqori ball (5 yulduz)."
+    }
+  ],
+  "service_items": [
+    {
+      "image": "https://www.wtlogistic.uz/assets/uslug1-uPCUvYpj.svg",
+      "title": "Avtomobil tashish",
+      "description": "Yuklaringiz uchun ishonchli va samarali avtomobil tashish xizmatlarini taqdim etamiz"
+    },
+    {
+      "image": "https://www.wtlogistic.uz/assets/uslug2-BAjZgUcU.svg",
+      "title": "Yuklar konsolidatsiyasi",
+      "description": "Yetkazib berishni optimallashtirish uchun bir nechta kichik yuklar partiyasini birlashtirish"
+    },
+    {
+      "image": "https://www.wtlogistic.uz/assets/uslug3-DZ8f4Bw7.svg",
+      "title": "Xitoydan yetkazib berish",
+      "description": "Xitoydan yuklarni tez va ishonchli yetkazib berishni tashkil qilamiz"
+    },
+    {
+      "image": "https://www.wtlogistic.uz/assets/uslug3-DZ8f4Bw7.svg",
+      "title": "Qiyin joylarga yetkazish",
+      "description": "Eng uzoq va qiyin hududlarga yetkazib berish xizmatini amalga oshiramiz"
+    },
+    {
+      "image": "https://www.wtlogistic.uz/assets/uslug5-BOhojed_.svg",
+      "title": "Ombor xizmatlari",
+      "description": "Yuklaringizni saqlash uchun zamonaviy ombor binolarini taqdim etamiz"
+    }
+  ],
+  "about": {
+    "services": {
+      "services_title": "Xizmatlar",
+      "services_subtitle": "Yig'ma yuklarni yetkazib berish",
+      "service_intro": "Kichik yuklar va doguzgullaklar uchun maxsus xizmat. O'zbekiston, Rossiya va Qozog'iston yo'nalishida tez va ishonchli yetkazib berish.",
+      "service1_weight": "Yuk og'irligi:",
+      "service1_range": "1 kg dan 10 tonnagacha",
+      "service1_routes": "Asosiy yo'nalishlar:",
+      "service1_routes_detail": "O'zbekiston-Rossiya, O'zbekiston-Qozog'iston va teskari yo'nalishlar",
+      "service2_title": "Avtomobil yuk tashish",
+      "service2_text": "Katta yuklar uchun maxsus transport xizmati. O'zbekiston, Rossiya, Qozog'iston, Turkiya va Yevropa bo'ylab yetkazib berish.",
+      "service2_weight": "Yuk og'irligi:",
+      "service2_range": "10 tonnadan 21 tonnagacha",
+      "service2_routes": "Yo'nalishlar:",
+      "service2_routes_detail": "O'zbekiston, Rossiya, Qozog'iston, Turkiya va Yevropa",
+      "service_extra_info": "Bu tashishlar turli sohalarning ishlashiga ta’minotida muhim rol o‘ynaydi va milliy iqtisodiyotning barqarorligini ta’minlaydi. Biz har qanday yuklarni ichki hamda xalqaro bo‘ylab yetkazib berish, shuningdek yuklarni konteyner, kemalar, poyezdlar, avtomobillar va samolyotlar orqali tezkor va samarali yetkazib berish bo'yicha kompleks xizmatlarni taqdim etamiz.",
+      "service_image_alt": "Yuk mashinasi"
+    },
+    "about_us": {
+      "about_title": "Biz haqimizda",
+      "about_subtitle": "Yuk tashish bozorida 5 yildan ortiq faoliyat yuritayotgan dinamik rivojlanayotgan kompaniya. Bizning yo'nalishimiz - Yevropa, Rossiya, Turkiya va MDH mamlakatlarida avtomobil transportida yuk tashish.",
+      "advantages_title": "Bizning afzalliklarimiz",
+      "advantages_list": [
+        "1 tonnadan 22 tonnagacha yuk mashinalari.",
+        "Hajmdan ham dolzarb har qanday murakkablikdagi yuklarni tashish va ekspeditasiya qilish.",
+        "Yuklab-tushirishda paydo bo'ladigan har qanday muammolarda yordam.",
+        "Bojxona brokeri yordami.",
+        "Yukchi shaxslar va yukka tartibligi tadbirkorlar bilan ishlashimiz.",
+        "Har qanday to'lov shartlari."
+      ],
+      "info_boxes": [
+        { "text": "Tranzit yetkazib berish (konsolidatsiyalangan tashish) har doim tejamkorlikdir." },
+        { "text": "Yuk transport kompaniyasining afzalliklari saqlanib qoladi: ishonchli transport, tajribali haydovchilar, sinovdan o'tgan yo'nalishlar va mulkingizning kafolatlangan xavfsizligi." },
+        { "text": "Shoshilinch buyurtmalar bo'lsa ham, doimo bo'sh joy bo'lgan transport mavjud." },
+        { "text": "Yetkazib berishning barcha bosqichlarini nazorat qilib, biz yuklaringiz qayerda ekanligini, uning muddati va yakuniy nuqtaga yetib kelish sanasini aniq bilamiz." },
+        { "text": "Biz bozorda ishonchli hamkor sifatida obro' qozondik." },
+        { "text": "Bizga ishonishingiz mumkin." },
+        { "text": "Aniqlashni bilib, ma'lum bir sanada yetkazib berish imkoniyatini aniq paydo bo'lgan har qanday savollar bo'yicha maslahat uchun veb-saytda so'rov qoldiring yoki shunchaki qo'ng'iroq qiling.", "contact": true }
+      ]
+    }
+  },
+  "transport": {
+  "reliability": {
+    "title": "Ishonchlilik va xavfsizlik",
+    "subtitle": "Biz zamonaviy texnologiyalar va sinovdan o'tgan usullar yordamida yuklaringizni ishonchli va xavfsiz yetkazib berishni kafolatlaymiz.",
+    "advantages": [
+      { "title": "Tajribali jamoa", "description": "Mutaxassislarimiz sizga sifatli xizmat ko'rsatishni ta'minlaydi." },
+      { "title": "Mijozlarni qo'llab-quvvatlash", "description": "24/7 qo'llab-quvvatlash va yuk xavfsizligi bizning ustuvor vazifamiz." },
+      { "title": "Global tarmoq", "description": "Keng logistika tarmog'i orqali yuklaringizni tez va qulay yetkazamiz." },
+      { "title": "Tez yetkazib berish", "description": "Har qanday manzilga tezkor va kafolatli yetkazib berish." }
+    ]
+  },
+  "delivery_content": [
+    {
+      "image": "https://www.wtlogistic.uz/assets/russia-truck-Dy4GX_At.webp",
+      "title": "Turkiyadan yuk tashish",
+      "description": "Turkiyadan O'zbekistonga sifatli va ishonchli yuk tashish xizmatlari."
+    },
+    {
+      "image": "https://www.wtlogistic.uz/assets/regional-truck-Ccc1ZLwb.png",
+      "title": "Yevropadan yetkazib berish",
+      "description": "Yevropadan tez va qulay yuklarni yetkazib berish uchun ishonchli logistika xizmatlari."
+    },
+    {
+      "image": "https://www.wtlogistic.uz/assets/europa-truck-DSyMklPq.webp",
+      "title": "Xitoydan yetkazib berish",
+      "description": "Xitoydan yuklarni tez va ishonchli yetkazib berishni tashkil qilamiz."
+    },
+    {
+      "image": "https://www.wtlogistic.uz/assets/kazakhstan-truck-DIwjfxVn.jpeg",
+      "title": "Rossiyadan yuk tashish",
+      "description": "Rossiyadan O‘zbekistonga yuklarni tez va xavfsiz olib kelamiz."
+    },
+    {
+      "image": "https://www.wtlogistic.uz/assets/regional-truck-Ccc1ZLwb.png",
+      "title": "Qozog‘istondan yuk tashish",
+      "description": "Qozog‘istondan yuklarni o‘z vaqtida va kafolat bilan yetkazib beramiz."
+    }
+  ],
+  "trucks": {
+    "title": "Yuk mashinalarimiz"
+  },
+  "tabs_content": {
+    "konstruksiya": {
+      "image": "https://www.wtlogistic.uz/assets/eurofura-InAm4YcL.png",
+      "title": "Eurofura",
+      "description": "Yig'ma yuklar, muzlatgichli, avto tashish va boshqa transport turlari.",
+      "volumeOptions": [
+        { "m3": "92 m³ (EURO)", "t": "19 t", "active": true },
+        { "m3": "90 m³ (EURO)", "t": "19 t" },
+        { "m3": "60 m³ (EURO)", "t": "12 t" }
+      ],
+      "specs": [
+        { "label": "Yuk balandligi", "value": "19.4 m" },
+        { "label": "Yuk eni", "value": "2.45 m" },
+        { "label": "Yuk hajmi", "value": "92 m³" },
+        { "label": "Yuk ko'tarish quvvati", "value": "20-24 tonna" }
+      ]
+    },
+    "tasar": {
+      "image": "https://www.wtlogistic.uz/assets/bigtonna-xZG42uLJ.png",
+      "title": "Tasar",
+      "description": "Tasar yuk mashinasining xususiyatlari va afzalliklari.",
+      "volumeOptions": [
+        { "m3": "85 m³ (EURO)", "t": "18 t", "active": true },
+        { "m3": "75 m³ (EURO)", "t": "17 t" }
+      ],
+      "specs": [
+        { "label": "Yuk balandligi", "value": "18.0 m" },
+        { "label": "Yuk eni", "value": "2.40 m" },
+        { "label": "Yuk hajmi", "value": "85 m³" },
+        { "label": "Yuk ko'tarish quvvati", "value": "18-22 tonna" }
+      ]
+    },
+    "oʻrta hajmli": {
+      "image": "https://www.wtlogistic.uz/assets/eurofura-InAm4YcL.png",
+      "title": "O'rta hajmli yuk mashinasi",
+      "description": "O'rta hajmli yuklar uchun samarali va ishonchli yechimlar.",
+      "volumeOptions": [
+        { "m3": "45 m³ (EURO)", "t": "8 t", "active": true },
+        { "m3": "30 m³ (EURO)", "t": "5 t" }
+      ],
+      "specs": [
+        { "label": "Yuk balandligi", "value": "12.0 m" },
+        { "label": "Yuk eni", "value": "2.20 m" },
+        { "label": "Yuk hajmi", "value": "45 m³" },
+        { "label": "Yuk ko'tarish quvvati", "value": "5-10 tonna" }
+      ]
+    }
+  },
+  "buttons": {
+    "order": "Buyurtma berish"
+  }
+},
+"offer": {
+    "title": "Tez va ishonchli xalqaro yuk tashish xizmati",
+    "from": "Qayerdan",
+    "to": "Qayerga",
+    "cargo": "Yuk nomi",
+    "phone": "Telefon",
+    "send": "Yuborish"
+  },
+  "footer": {
+    "home": {
+      "title": "📌 Bosh sahifa",
+      "about": "Biz haqimizda",
+      "services": "Xizmatlar",
+      "pricing": "Tariflar",
+      "tracking": "Yuklarni kuzatish"
+    },
+    "contacts": {
+      "title": "📞 Kontaktlar"
+    },
+    "follow": {
+      "title": "🌐 Bizni kuzating"
+    },
+    "rights": "© 2025 TransCompany. Barcha huquqlar himoyalangan."
+  }
+
+}
